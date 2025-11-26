@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Cupcake</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="nav container">
+      <h1 class="logo"> Happy Cupcake</h1>
+      <nav>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#review">Review</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+          <li><a href="#pesanan">Pesanan</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Beranda -->
+  <section id="beranda" class="hero">
+    <div class="container">
+      <h2>Selamat datang di Happy Cupcake</h2>
+      <p>Cupcake lucu, manis, dan penuh warna untuk membuat harimu ceria.</p>
+      <a href="#menu" class="btn">Lihat Menu</a>
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section id="tentang" class="container">
+    <h2>Tentang Kami</h2>
+    <p>Happy Cupcake menghadirkan cupcake premium dengan dekorasi yang gemes. Dibuat dengan bahan berkualitas dan penuh cinta.</p>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="container">
+    <h2>Menu</h2>
+    <div class="grid">
+      <div class="card"><img src="vanila.jpg" alt="Vanilla Cream"><h3>Vanilla Cream</h3><p>Rp 12.000</p></div>
+      <div class="card"><img src="cokkklt.jpg"  alt="Chocolate Fudge"><h3>Chocolate Fudge</h3><p>Rp 13.000</p></div>
+      <div class="card"><img src="coklat.jpg" alt="Strawberry Pastel"><h3>Strawberry Pastel</h3><p>Rp 13.000</p></div>
+      <div class="card"><img src="cokies.jpg" alt="Cokies and cream"><h3>Cokies and cream</h3><p>Rp 14.000</p></div>
+      <div class="card"><img src="matcha.jpg" alt="Matcha Milk"><h3>Matcha Milk</h3><p>Rp 14.000</p></div>
+      <div class="card"><img src="lemon.jpg" alt="Lemon Zesty"><h3>Lemon Zesty</h3><p>Rp 12.000</p></div>
+      <div class="card"><img src="berry.jpg" alt="Blueberry Cloud"><h3>Blueberry Cloud</h3><p>Rp 13.000</p></div>
+      <div class="card"><img src="red velvet.jpg" alt="Red Velvet"><h3>Red Velvet</h3><p>Rp 15.000</p></div>
+      <div class="card"><img src="cri.jpg" alt="Cerrry"><h3>Cerry</h3><p>Rp 14.000</p></div>
+      <div class="card"><img src="karamelll.jpg" alt="Salted Caramel"><h3>Salted Caramel</h3><p>Rp 15.000</p></div>
+       <div class="card"><img src="marshmellow.jpg" alt="Marshmellow"><h3>marshmellow</h3><p>Rp 15.000</p></div>
+        <div class="card"><img src="mangga.jpg" alt="Mangga"><h3>Mangga</h3><p>Rp 15.000</p></div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section id="review" class="container">
+    <h2>Review Pelanggan</h2>
+    <div class="grid">
+      <div class="review-card"><div class="stars">★★★★★</div><h4>oktavino</h4><p>“Strawberry Pastel gemes, rasanya segar dan lembut!”</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><h4>bagus</h4><p>“Chocolate Fudge rich banget, pecinta cokelat pasti suka.”</p></div>
+      <div class="review-card"><div class="stars">★★★★☆</div><h4>ferdiansyah</h4><p>“Vanilla Cream wangi, dekorasinya rapi. Anak-anak suka!”</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><h4>rara</h4><p>" enak banget banyak varian rasanya!”</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><h4>sekha</h4><p>“wajib cobain enak banget!”</p></div>
+      <div class="review-card"><div class="stars">★★★★★</div><h4>khilma</h4><p>“ga bikin eneg manisnya”</p></div>
+    </div>
+    </div>
+  </section>
+  <!-- Kontak -->
+<section id="kontak" class="container">
+  <h2>Kontak Pesanan</h2>
+  <div class="contact-logo">
+    <a href="https://wa.me/62085712078660" class="wa-logo">📱</a>
+   
+  </div>
+</section>
+<!-- Pesanan -->
+<section id="pesanan" class="container">
+  <h2>Formulir Pemesanan</h2>
+  <form id="formPemesanan">
+    <label for="nama">Nama Lengkap:</label><br>
+    <input type="text" id="nama" name="nama" required><br><br>
+
+    <label for="noWa">Nomor WhatsApp:</label><br>
+    <input type="text" id="noWa" name="noWa" placeholder="contoh: 62857xxxxxxx" required><br><br>
+
+    <label for="menu">Nama Pesanan</label><br>
+    <input type="text" id="menu" name="menu" placeholder="contoh: Cupcake Vanilla Cream" required><br><br>
+
+    <label for="jumlah">Jumlah:</label><br>
+    <input type="number" id="jumlah" name="jumlah" min="1" required><br><br>
+
+    <button type="submit" class="btn">Pesan via WhatsApp</button>
+  </form>
+</section>
+
+<script>
+document.getElementById("formPemesanan").addEventListener("submit", function(event){
+    event.preventDefault();
+
+    let nama = document.getElementById("nama").value;
+    let noWa = document.getElementById("noWa").value;
+    let menu = document.getElementById("menu").value;
+    let jumlah = document.getElementById("jumlah").value;
+
+    // Nomor WA toko (ganti dengan nomor admin toko)
+    let noToko = "6281234567890";
+
+    // Format pesan
+    let pesanWA = `Halo Happy Cupcake! Saya ${nama} ingin memesan:\n\n` +
+                  `🍰 Pesanan: ${menu}\n` +
+                  `📦 Jumlah: ${jumlah}\n\n` +
+                  `Nomor WA saya: ${noWa}`;
+
+    // Buka WhatsApp ke nomor toko
+    let url = `https://wa.me/${noToko}?text=${encodeURIComponent(pesanWA)}`;
+    window.open(url, "_blank");
+});
+</script>
+</script>
+  <!-- Lokasi -->
+  <section id="lokasi" class="container">
+    <h2>Lokasi</h2>
+    <p>📍 Sumurbanger Tersono Batang</p>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6076.073475265232!2d109.96097854421986!3d-7.086126252473478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e706db7df13d40b%3A0x7ecc14d3de8f7e24!2sTri%20Collection!5e1!3m2!1sid!2sid!4v1764128204423!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p> Nayfa Asriadina — 26 — XI TKJ 3</p>
+    <!DOCTYPE html
+    

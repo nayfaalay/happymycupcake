@@ -1,0 +1,785 @@
+:root {
+  --cream: #fff8f0;
+  --pink: #ffc0cb;
+  --rose: hsl(340, 100%, 74%);
+  --mint: #ffc0cb;
+  --choco: #5a3e2b;
+  --shadow: 0 6px 12px rgba(0,0,0,0.1);
+  --radius: 18px;
+}
+
+/* Reset & base */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--cream);
+  color: var(--choco);
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* Navbar */
+header {
+  background: var(--pink);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px 20px;
+}
+.logo {
+  font-family: "Baloo 2", cursive;
+  font-weight: 700;
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.nav a {
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.nav a:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--rose);
+  color: hsl(340, 100%, 74%);
+}
+.hero h2 {
+  font-family: "Baloo 2", cursive;
+  font-size: 2.2rem;
+}
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: var(--mint);
+  color: var(--choco);
+  border-radius: 25px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: var(--pink);
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Baloo 2", cursive;
+}
+
+/* Menu grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  margin: 8px 0 4px;
+}
+.card p {
+  font-weight: 600;
+  color: var(--rose);
+}
+
+/* Review */
+.review-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+}
+.stars {
+  color: gold;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+.review-card h4 {
+  margin: 5px 0;
+  font-weight: 700;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: auto;
+}
+form input, form select, form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-family: inherit;
+}
+form button {
+  background: var(--rose);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+form button:hover {
+  background: var(--pink);
+}
+
+/* Footer */
+footer {
+  background: var(--pink);
+  text-align: center;
+  padding: 20px;
+  font-weight: 700;
+}
+/* Animasi goyang untuk logo */
+.logo {
+  font-family: 'Baloo 2', cursive;
+  font-size: 32px;
+  color: #ff69b4;
+  animation: wiggle 2s infinite;
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(3deg); }
+  50% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Animasi tombol berdenyut */
+.btn {
+  display: inline-block;
+  background-color: #ff69b4;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Animasi hover pada card menu */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) rotate(-2deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* Hero section dengan bubble background */
+.hero {
+  position: relative;
+  background-image: url("pink.jpg"); /* ganti dengan nama file fotomu */
+  background-size: cover;   /* biar penuh */
+  background-position: center; /* posisi tengah */
+  padding: 100px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Bubble animasi */
+.hero::before,
+.hero::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 182, 193, 0.4); /* pink pastel transparan */
+  animation: float 8s infinite ease-in-out;
+}
+
+.hero::before {
+  width: 120px;
+  height: 120px;
+  left: 10%;
+  top: 20%;
+}
+
+.hero::after {
+  width: 80px;
+  height: 80px;
+  right: 15%;
+  bottom: 25%;
+  animation-delay: 4s;
+}
+
+/* Keyframes bubble mengapung */
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-40px) scale(1.1); }
+  100% { transform: translateY(0) scale(1); }
+}
+/* Section Tentang Kami */
+#tentang {
+  background: linear-gradient(135deg, #ffe4f7, #fff0f5); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+  max-width: 900px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Judul Tentang Kami */
+#tentang h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Garis dekoratif di bawah judul */
+#tentang h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Paragraf Tentang Kami */
+#tentang p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Bubble dekoratif */
+#tentang::before,
+#tentang::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 182, 193, 0.3);
+  animation: float 10s infinite ease-in-out;
+}
+
+#tentang::before {
+  width: 120px;
+  height: 120px;
+  left: -40px;
+  top: 20px;
+}
+
+#tentang::after {
+  width: 80px;
+  height: 80px;
+  right: -30px;
+  bottom: 30px;
+  animation-delay: 5s;
+}
+
+/* Animasi bubble */
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-30px) scale(1.1); }
+  100% { transform: translateY(0) scale(1); }
+}
+/* Section Menu */
+#menu {
+  background: linear-gradient(135deg, #fff0f5, #ffe4f7); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1100px;
+}
+
+/* Judul Menu */
+#menu h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 40px;
+  color: #ff69b4;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* Garis dekoratif di bawah judul */
+#menu h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Grid menu */
+#menu .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Card menu */
+#menu .card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#menu .card:hover {
+  transform: translateY(-10px) rotate(-2deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Gambar menu */
+#menu .card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Nama menu */
+#menu .card h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 22px;
+  color: #ff69b4;
+  margin-bottom: 8px;
+}
+
+/* Harga menu */
+#menu .card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #555;
+}
+/* Section Review */
+#review {
+  background: linear-gradient(135deg, #fff0f5, #ffe4f7); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1100px;
+}
+
+/* Judul Review */
+#review h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+#review h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Grid review */
+#review .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Card review */
+.review-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Nama pelanggan */
+.review-card h4 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 20px;
+  color: #ff69b4;
+  margin: 10px 0;
+}
+
+/* Teks review */
+.review-card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Bintang rating */
+.stars {
+  font-size: 18px;
+  color: #ffb347; /* warna emas pastel */
+  margin-bottom: 8px;
+  animation: sparkle 2s infinite;
+}
+
+/* Animasi bintang berkilau */
+@keyframes sparkle {
+  0% { transform: scale(1); color: #ffb347; }
+  50% { transform: scale(1.2); color: #ffd700; }
+  100% { transform: scale(1); color: #ffb347; }
+}
+/* Section Kontak */
+#kontak {
+  background: linear-gradient(135deg, #ffe4f7, #fff0f5); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+  max-width: 900px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Judul Kontak */
+#kontak h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+#kontak h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Teks kontak */
+#kontak p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: #555;
+  margin: 10px 0;
+}
+
+/* Link kontak (WhatsApp & Email) */
+#kontak a {
+  color: #ff69b4;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#kontak a:hover {
+  color: #ffb347;
+}
+
+/* Bubble dekoratif */
+#kontak::before,
+#kontak::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 182, 193, 0.3);
+  animation: float 10s infinite ease-in-out;
+}
+
+#kontak::before {
+  width: 100px;
+  height: 100px;
+  left: -30px;
+  top: 20px;
+}
+
+#kontak::after {
+  width: 70px;
+  height: 70px;
+  right: -25px;
+  bottom: 25px;
+  animation-delay: 5s;
+}
+
+/* Animasi bubble */
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-25px) scale(1.1); }
+  100% { transform: translateY(0) scale(1); }
+}
+/* Section Formulir Pemesanan */
+#pesanan {
+  background: linear-gradient(135deg, #fff0f5, #ffe4f7); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin: 50px auto;
+  max-width: 700px;
+}
+
+/* Judul Formulir */
+#pesanan h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+#pesanan h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Form styling */
+#pesanan form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Label */
+#pesanan label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #444;
+  text-align: left;
+}
+
+/* Input, Select, Textarea */
+#pesanan input,
+#pesanan select,
+#pesanan textarea {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  padding: 12px;
+  border: 2px solid #ffb6c1;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek fokus */
+#pesanan input:focus,
+#pesanan select:focus,
+#pesanan textarea:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 8px rgba(255,105,180,0.4);
+}
+
+/* Tombol kirim */
+#pesanan button {
+  background: #ff69b4;
+  color: white;
+  font-family: 'Baloo 2', cursive;
+  font-size: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease, backgroundd 0.3s ease;
+  animation: pulse 1.5s infinite;
+}
+
+/* Hover tombol */
+#pesanan button:hover {
+  background: #fc8ac1;
+  transform: scale(1.05);
+}
+
+/* Animasi tombol berdenyut */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+/* Section Lokasi */
+#lokasi {
+  background: linear-gradient(135deg, #fff0f5, #ffe4f7); /* pastel gradasi */
+  padding: 60px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin: 50px auto;
+  max-width: 900px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Judul Lokasi */
+#lokasi h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 36px;
+  color: #ff69b4;
+  margin-bottom: 20px;
+}
+
+#lokasi h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #fc8ac1;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Teks lokasi */
+#lokasi p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Map iframe */
+#lokasi iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+#lokasi iframe:hover {
+  transform: scale(1.02);
+}
+
+/* Bubble dekoratif */
+#lokasi::before,
+#lokasi::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 182, 193, 0.3);
+  animation: float 10s infinite ease-in-out;
+}
+
+#lokasi::before {
+  width: 100px;
+  height: 100px;
+  left: -30px;
+  top: 20px;
+}
+
+#lokasi::after {
+  width: 70px;
+  height: 70px;
+  right: -25px;
+  bottom: 25px;
+  animation-delay: 5s;
+}
+
+/* Animasi bubble */
+@keyframes float {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-25px) scale(1.1); }
+  100% { transform: translateY(0) scale(1); }
+}
+/* Kontak Section */
+#kontak {
+  background: linear-gradient(135deg, #ffe4f7, #fff0f5);
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+  max-width: 600px;
+}
+
+/* Judul */
+#kontak h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 32px;
+  color: #ff69b4;
+  margin-bottom: 25px;
+}
+
+/* Logo kontak */
+.contact-logo {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.contact-logo a {
+  font-size: 50px;
+  text-decoration: none;
+  color: #ff69b4;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-logo a:hover {
+  transform: scale(1.2);
+  color: #ffb347; /* berubah jadi pastel orange saat hover */
+}
